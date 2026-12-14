@@ -3,7 +3,7 @@
 
   <PropertyGroup>
 	<TargetFrameworks>net11.0;net10.0</TargetFrameworks>
-    <Version>11.1.0</Version>
+    <Version>11.1.1-r1</Version>
     <AllowedOutputExtensionsInPackageBuildOutputFolder>
       $(AllowedOutputExtensionsInPackageBuildOutputFolder);.pdb
     </AllowedOutputExtensionsInPackageBuildOutputFolder>
