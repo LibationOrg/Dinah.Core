@@ -6,7 +6,7 @@
 	<TargetFrameworks>net11.0-windows7;net10.0-windows7</TargetFrameworks>
 	<EnableWindowsTargeting>true</EnableWindowsTargeting>
     <UseWindowsForms>true</UseWindowsForms>
-    <Version>11.1.1-r1</Version>
+    <Version>11.1.2</Version>
     <ApplicationIcon />
     <StartupObject />
     <AllowedOutputExtensionsInPackageBuildOutputFolder>
@@ -15,7 +15,7 @@
   </PropertyGroup>
 
   <ItemGroup Condition=" '$(Configuration)|$(Platform)'=='Release|AnyCPU' ">
-    <PackageReference Include="Dinah.Core" Version="[11.1.1-r1,12.0.0)" />
+    <PackageReference Include="Dinah.Core" Version="[11.1.2,12.0.0)" />
   </ItemGroup>
 
   <ItemGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">

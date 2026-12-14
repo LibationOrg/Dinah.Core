@@ -4,7 +4,7 @@
   <PropertyGroup>
 	<TargetFrameworks>net11.0;net10.0</TargetFrameworks>
     <ImplicitUsings>enable</ImplicitUsings>
-    <Version>11.1.1-r1</Version>
+    <Version>11.1.2</Version>
     <AllowedOutputExtensionsInPackageBuildOutputFolder>
       $(AllowedOutputExtensionsInPackageBuildOutputFolder);.pdb
     </AllowedOutputExtensionsInPackageBuildOutputFolder>
@@ -13,7 +13,8 @@
   <ItemGroup>
     <PackageReference Include="Devlooped.CredentialManager" Version="[2.7.0,3.0.0)" />
     <PackageReference Include="Newtonsoft.Json" Version="[13.0.4,14.0.0)" />
-    <PackageReference Include="Serilog.Settings.Configuration" Version="[11.0.1,12.0.0)" />
+    <PackageReference Include="Serilog.Settings.Configuration" Version="[10.0.1,11.0.0)" Condition="'$(TargetFramework)' == 'net10.0'" />
+    <PackageReference Include="Serilog.Settings.Configuration" Version="[11.0.1,12.0.0)" Condition="'$(TargetFramework)' == 'net11.0'" />
     <PackageReference Include="Serilog.Sinks.Console" Version="[6.1.2,7.0.0)" />
     <PackageReference Include="Serilog.Sinks.File" Version="[8.0.0,9.0.0)" />
     <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="[11.0.1,12.0.0)" />
