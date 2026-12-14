@@ -157,8 +157,7 @@ namespace Dinah.Core
         public static string Concat(this string? str0, string? str1) =>
             string.Concat(str0, str1);
 
-        public static string Copy(this string str) =>
-            string.Copy(str);
+        public static string Copy(this string str) => new string(str);
 
         /// <summary>Determines whether two specified System.String objects have the same value. A parameter specifies the culture, case, and sort rules used in the comparison.</summary>
         /// <param name="a">The first string to compare, or null. </param>

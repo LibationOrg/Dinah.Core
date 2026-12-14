@@ -14,7 +14,7 @@ namespace Dinah.Core.IO
 
 		public override void WriteLine() => Serilog.Log.Logger.Information("");
 
-		public override void WriteLine(string? value) => Serilog.Log.Logger.Information(value);
+		public override void WriteLine(string? value) => Serilog.Log.Logger.Information(value ?? "");
 		public override void WriteLine(bool value) => Serilog.Log.Logger.Information($"{value}");
 		public override void WriteLine(char value) => Serilog.Log.Logger.Information($"{value}");
 		public override void WriteLine(decimal value) => Serilog.Log.Logger.Information($"{value}");
