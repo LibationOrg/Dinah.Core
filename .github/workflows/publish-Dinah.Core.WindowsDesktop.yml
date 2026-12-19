@@ -13,13 +13,16 @@ jobs:
       id-token: write
       contents: read
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - name: Setup dotnet
-        uses: actions/setup-dotnet@v5
+        uses: actions/setup-dotnet@v6
         with:
           dotnet-version: 11.x
+      - name: Decode Strong Name Private Key
+        run: |
+          [System.IO.File]::WriteAllBytes("private.snk", [System.Convert]::FromBase64String("${{ secrets.SN_PRIVATE_KEY }}"))
       - name: Build
-        run: dotnet build Dinah.Core.WindowsDesktop/Dinah.Core.WindowsDesktop.csproj --configuration Release
+        run: dotnet build Dinah.Core.WindowsDesktop/Dinah.Core.WindowsDesktop.csproj --configuration Release -p:PublicSign=false -p:AssemblyOriginatorKeyFile=../private.snk
       - name: Pack
         run: dotnet pack Dinah.Core.WindowsDesktop/Dinah.Core.WindowsDesktop.csproj --no-build --configuration Release -o nupkg
       - name: NuGet login

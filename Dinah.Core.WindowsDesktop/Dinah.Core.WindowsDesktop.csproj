@@ -2,16 +2,13 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
+    <Version>11.1.2</Version>
     <OutputType>Library</OutputType>
 	<TargetFrameworks>net11.0-windows7;net10.0-windows7</TargetFrameworks>
 	<EnableWindowsTargeting>true</EnableWindowsTargeting>
     <UseWindowsForms>true</UseWindowsForms>
-    <Version>11.1.2</Version>
     <ApplicationIcon />
     <StartupObject />
-    <AllowedOutputExtensionsInPackageBuildOutputFolder>
-      $(AllowedOutputExtensionsInPackageBuildOutputFolder);.pdb
-    </AllowedOutputExtensionsInPackageBuildOutputFolder>
   </PropertyGroup>
 
   <ItemGroup Condition=" '$(Configuration)|$(Platform)'=='Release|AnyCPU' ">
